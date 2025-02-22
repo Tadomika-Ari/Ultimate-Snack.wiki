@@ -1,1 +1,1 @@
-Bienvenue sur Snake project ! Un projet... de débutant !
+Bienvenue sur Ultimate Snack ! Un projet... de débutant !
